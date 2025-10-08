@@ -1,12 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda</title>
-</head>
-<body>
-    <h1>HALAMAN UTAMA</h1>
-    <p>teks diparagraf ini untuk menulis narasi penjelasan tentang halaman utama</p>
-</body>
-</html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="color-scheme" content="dark light" />
+        <title>StreamBox — Tonton Film & Serial Favoritmu</title>
+        <meta
+            name="description"
+            content="StreamBox adalah landing page gaya Netflix: tonton film & serial favoritmu dengan tampilan elegan, responsif, dan mudah digunakan."
+        />
+        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 64 64'%3E%3Crect rx='12' width='64' height='64' fill='%23e50914'/%3E%3Cpolygon points='26,20 46,32 26,44' fill='white'/%3E%3C/svg%3E" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="navbar" aria-label="Navigasi utama">
+            <div class="nav-left">
+                <div class="brand" aria-label="StreamBox">StreamBox</div>
+            </div>
+            <div class="nav-right">
+                <select class="lang-select" aria-label="Pilih bahasa">
+                    <option value="id" selected>Indonesia</option>
+                    <option value="en">English</option>
+                </select>
+                <button class="btn btn-outline" type="button">Masuk</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- HERO -->
+            <section class="hero" aria-label="Bagian pembuka">
+                <div class="hero-bg" aria-hidden="true"></div>
+                <div class="hero-content">
+                    <h1>Tonton film dan serial favoritmu, kapan saja.</h1>
+                    <p class="sub">Nikmati tayangan berkualitas tinggi dengan pengalaman sederhana dan elegan.</p>
+                    <form class="cta" onsubmit="return false" aria-label="Form mulai menonton">
+                        <label class="visually-hidden" for="email">Email</label>
+                        <input id="email" type="email" placeholder="Alamat email" inputmode="email" autocomplete="email" />
+                        <button id="ctaStart" class="btn btn-primary" type="button" aria-label="Mulai">Mulai ▶</button>
+                    </form>
+                    <p class="disclaimer">Website contoh bergaya Netflix untuk keperluan pembelajaran. Tidak terkait dengan layanan resmi mana pun.</p>
+                </div>
+            </section>
+
+            <!-- ROWS / CAROUSELS -->
+            <section class="rows" aria-label="Koleksi tayangan">
+                <div class="row" data-row="trending">
+                    <div class="row-head">
+                        <h2>Sedang Tren</h2>
+                        <div class="row-controls">
+                            <button class="arrow left" aria-label="Geser ke kiri" data-dir="-1">❮</button>
+                            <button class="arrow right" aria-label="Geser ke kanan" data-dir="1">❯</button>
+                        </div>
+                    </div>
+                    <div class="row-content" role="list" aria-label="Sedang Tren"></div>
+                </div>
+
+                <div class="row" data-row="movies">
+                    <div class="row-head">
+                        <h2>Film Populer</h2>
+                        <div class="row-controls">
+                            <button class="arrow left" aria-label="Geser ke kiri" data-dir="-1">❮</button>
+                            <button class="arrow right" aria-label="Geser ke kanan" data-dir="1">❯</button>
+                        </div>
+                    </div>
+                    <div class="row-content" role="list" aria-label="Film Populer"></div>
+                </div>
+
+                <div class="row" data-row="series">
+                    <div class="row-head">
+                        <h2>Serial Teratas</h2>
+                        <div class="row-controls">
+                            <button class="arrow left" aria-label="Geser ke kiri" data-dir="-1">❮</button>
+                            <button class="arrow right" aria-label="Geser ke kanan" data-dir="1">❯</button>
+                        </div>
+                    </div>
+                    <div class="row-content" role="list" aria-label="Serial Teratas"></div>
+                </div>
+            </section>
+
+            <!-- FEATURES STRIP -->
+            <section class="features" aria-label="Fitur utama">
+                <div class="feature">
+                    <div class="feat-icon">📺</div>
+                    <h3>Tonton di mana saja</h3>
+                    <p>Nikmati di ponsel, tablet, laptop, atau TV-mu.</p>
+                </div>
+                <div class="feature">
+                    <div class="feat-icon">⚡</div>
+                    <h3>Streaming cepat</h3>
+                    <p>Pengalaman mulus dengan kontrol sederhana.</p>
+                </div>
+                <div class="feature">
+                    <div class="feat-icon">🔒</div>
+                    <h3>Kendalikan privasi</h3>
+                    <p>Data-mu tetap milikmu. Tidak ada pendaftaran nyata di sini.</p>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="faq" aria-label="Pertanyaan yang sering ditanyakan">
+                <h2>Pertanyaan Umum</h2>
+                <details>
+                    <summary>Apakah ini Netflix asli?</summary>
+                    <div>Ini hanyalah contoh website bergaya Netflix untuk belajar front-end.</div>
+                </details>
+                <details>
+                    <summary>Apakah tombol "Mulai" benar-benar mendaftar?</summary>
+                    <div>Tidak. Tombol hanya untuk demonstrasi dan akan menggulir ke koleksi.</div>
+                </details>
+                <details>
+                    <summary>Bagaimana cara menjalankannya?</summary>
+                    <div>Buka file ini (index.html) di browser. Tidak butuh server.</div>
+                </details>
+            </section>
+        </main>
+
+        <footer class="footer" aria-label="Bagian bawah">
+            <div class="footer-inner">
+                <div class="brand small">StreamBox</div>
+                <nav class="footer-links" aria-label="Tautan footer">
+                    <a href="#">Pusat Bantuan</a>
+                    <a href="#">Ketentuan</a>
+                    <a href="#">Privasi</a>
+                    <a href="#">Kuki</a>
+                    <a href="#">Informasi Perusahaan</a>
+                </nav>
+                <p class="copyright">© <span id="year"></span> StreamBox. Untuk pembelajaran.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
